@@ -357,7 +357,25 @@ python main.py -i data/schedule.json --mode process -v
 
 ## Приложение В. История коммитов
 
-
+```text
+*   db29c32 (HEAD -> main, origin/main, origin/HEAD) Merge branch 'feature/cli'
+|\  
+| * 249b896 (origin/feature/cli, feature/cli) docs: update REPORT.md
+| * e2b223f docs: add project documentation
+| * b41a224 perf: optimize overlap detection and add benchmarks
+| * 47a06b3 test: add unit tests and configure coverage
+| * de39409 feat: implement CLI and add sample data
+| * c487845 feat: configure application logging
+|/
+*   70b8cc0 Merge branch 'feature/core'
+|\
+| * cc5887a (feature/core) feat: configure package exports
+| * 787c1b3 feat: implement schedule pipeline
+| * 58ad765 feat: implement schedule analyzer
+| * 5168459 feat: implement function decorators
+|/
+* 8158d7f chore: initialize project structure
+```
 
 ---
 
