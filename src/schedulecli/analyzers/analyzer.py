@@ -65,21 +65,24 @@ class Schedule:
         """Находит пересекающиеся события."""
         events = self.sort_events()
         result = []
-        for i in range(len(events)):
-            for j in range(i + 1, len(events)):
-                event1 = events[i]
-                event2 = events[j]
 
-                start1 = datetime.fromisoformat(
-                    event1["date"] + " " + event1["time"]
-                )
-                end1 = start1 + timedelta(minutes=event1["duration"])
+        for i in range(len(events)):
+            event1 = events[i]
+            start1 = datetime.fromisoformat(
+                event1["date"] + " " + event1["time"]
+            )
+            end1 = start1 + timedelta(minutes=event1["duration"])
+
+            for j in range(i + 1, len(events)):
+                event2 = events[j]
                 start2 = datetime.fromisoformat(
                     event2["date"] + " " + event2["time"]
                 )
 
-                if end1 > start2:
-                    result.append((event1, event2))
+                if end1 <= start2:
+                    break
+
+                result.append((event1, event2))
 
         return result
 
