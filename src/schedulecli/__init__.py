@@ -9,6 +9,7 @@ from .factories import (
 from .decorators import log_calls, count_calls, measure_time
 from .analyzers import Schedule
 from .pipeline import SchedulePipeline
+from .logger import setup_logging
 
 __version__ = "1.0.0"
 
@@ -21,5 +22,6 @@ __all__ = [
     "count_calls",
     "measure_time",
     "Schedule",
-    "SchedulePipeline"
+    "SchedulePipeline",
+    "setup_logging"
 ]
