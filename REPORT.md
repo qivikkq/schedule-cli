@@ -78,6 +78,7 @@ schedule-cli/
 ├── data/
 │   └── schedule.json
 ├── examples/
+│   ├── demo_usage.sh
 │   └── profile_timeit.py
 ├── src/
 │   └── schedulecli/
@@ -203,20 +204,20 @@ python -m coverage report -m
 Результат:
 
 ```text
-Name                                          Stmts   Miss   Cover
-------------------------------------------------------------------
-src/schedulecli/__init__.py                       7      0    100%
-src/schedulecli/analyzers/__init__.py             2      0    100%
-src/schedulecli/analyzers/analyzer.py            68      0    100%
-src/schedulecli/decorators/__init__.py            2      0    100%
-src/schedulecli/decorators/tools.py              38      0    100%
-src/schedulecli/factories/__init__.py             2      0    100%
-src/schedulecli/factories/transformers.py        20      0    100%
-src/schedulecli/logger.py                        17     14     18%
-src/schedulecli/pipeline/__init__.py              2      0    100%
-src/schedulecli/pipeline/processor.py            18      0    100%
-------------------------------------------------------------------
-TOTAL                                           176     14     92%
+Name                                        Stmts   Miss  Cover   Missing
+-------------------------------------------------------------------------
+src\schedulecli\__init__.py                     7      0   100%
+src\schedulecli\analyzers\__init__.py           2      0   100%
+src\schedulecli\analyzers\analyzer.py          70      1    99%   37
+src\schedulecli\decorators\__init__.py          2      0   100%
+src\schedulecli\decorators\tools.py            38      0   100%
+src\schedulecli\factories\__init__.py           2      0   100%
+src\schedulecli\factories\transformers.py      20      0   100%
+src\schedulecli\logger.py                      17     14    18%   9-35
+src\schedulecli\pipeline\__init__.py            2      0   100%
+src\schedulecli\pipeline\processor.py          18      0   100%
+-------------------------------------------------------------------------
+TOTAL                                         178     15    92%
 ```
 
 ### 4.4. Что покрывают тесты

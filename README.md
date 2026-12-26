@@ -23,6 +23,7 @@ schedule-cli/
 ├── data/
 │   └── schedule.json
 ├── examples/
+│   ├── demo_usage.sh
 │   └── profile_timeit.py
 ├── src/
 │   └── schedulecli/

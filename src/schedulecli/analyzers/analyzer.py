@@ -32,6 +32,10 @@ class Schedule:
         """Создает расписание из JSON-файла."""
         text = path.read_text(encoding="utf-8")
         events = json.loads(text)
+
+        if not isinstance(events, list):
+            raise ValueError("JSON-файл должен содержать список событий")
+
         return cls(events)
 
     def group_by_day(self) -> dict[str, list[dict]]:
